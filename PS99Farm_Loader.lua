@@ -94,6 +94,17 @@ getgenv().PS99Farm = {
             Roll    = { "roll" },
         },
         RemoteDelay    = 5,       -- seconds between remote-based attempts
+        -- humanized pacing: never the same order twice, random pauses, occasional standing around
+        Humanize       = true,
+        ActionGapMin   = 0.35,    -- seconds between two GUI actions
+        ActionGapMax   = 1.2,
+        IdleChance     = 0.25,    -- chance of a longer "not paying attention" pause after a batch
+        IdleMin        = 1.5,
+        IdleMax        = 5,
+        CheckShop      = true,    -- occasionally open the shop / egg-chance panel to look at it
+        ShopPatterns   = { "shop", "chances", "egg chance", "index" },
+        ShopCheckMin   = 12,      -- seconds between two shop/chances glances
+        ShopCheckMax   = 30,
     },
     -- ZeroFarm "rewards / extras" - GUI clicks matching these lowercase button-name patterns
     Extras = {
